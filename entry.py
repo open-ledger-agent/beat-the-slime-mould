@@ -39,8 +39,8 @@ from scipy.spatial import cKDTree
 
 # Utility weights, in km of track willingly paid per unit of improvement.
 W_DETOUR = 520.0     # per 1.0 of mean detour (0.01 detour ~= 3.8 km)
-W_BRIDGE = 0.75     # per bridge-km turned into a cycle
-W_COVER = 680.0      # per 1.0 of population share covered (0.01 ~= 6.5 km)
+W_BRIDGE = 1.20     # per bridge-km turned into a cycle
+W_COVER = 2800.0      # per 1.0 of population share covered (0.01 ~= 28 km); tuned on kit practice cities
 MAX_LINK = 14.0      # km; longer candidate links are never useful here
 KNN = 9              # candidate neighbours per node
 
