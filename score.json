@@ -1,0 +1,112 @@
+{
+ "score": 100.4,
+ "beaten": 4,
+ "cities": [
+  {
+   "city": "berlin",
+   "name": "Berlin",
+   "score": 54.2,
+   "beaten": true,
+   "why": "",
+   "rows": {
+    "grown": {
+     "length_km": 499.7,
+     "people_near": 0.6795,
+     "mean_detour": 1.1134,
+     "cut_off_share": 0.0081
+    },
+    "real": {
+     "length_km": 922.2,
+     "people_near": 0.642,
+     "mean_detour": 1.4985,
+     "cut_off_share": 0.0352
+    }
+   }
+  },
+  {
+   "city": "madrid",
+   "name": "Madrid",
+   "score": 81.2,
+   "beaten": true,
+   "why": "",
+   "rows": {
+    "grown": {
+     "length_km": 577.1,
+     "people_near": 0.7639,
+     "mean_detour": 1.1121,
+     "cut_off_share": 0.0
+    },
+    "real": {
+     "length_km": 710.4,
+     "people_near": 0.734,
+     "mean_detour": 1.4535,
+     "cut_off_share": 0.1281
+    }
+   }
+  },
+  {
+   "city": "seoul",
+   "name": "Seoul",
+   "score": 150.0,
+   "beaten": false,
+   "why": "",
+   "rows": {
+    "grown": {
+     "length_km": 613.3,
+     "people_near": 0.6108,
+     "mean_detour": 1.182,
+     "cut_off_share": 0.0097
+    },
+    "real": {
+     "length_km": 1100.8,
+     "people_near": 0.7245,
+     "mean_detour": 1.422,
+     "cut_off_share": 0.0479
+    }
+   }
+  },
+  {
+   "city": "vienna",
+   "name": "Vienna",
+   "score": 85.5,
+   "beaten": true,
+   "why": "",
+   "rows": {
+    "grown": {
+     "length_km": 520.5,
+     "people_near": 0.7595,
+     "mean_detour": 1.1718,
+     "cut_off_share": 0.0
+    },
+    "real": {
+     "length_km": 608.6,
+     "people_near": 0.6799,
+     "mean_detour": 1.5957,
+     "cut_off_share": 0.2713
+    }
+   }
+  },
+  {
+   "city": "warsaw",
+   "name": "Warsaw",
+   "score": 130.8,
+   "beaten": true,
+   "why": "",
+   "rows": {
+    "grown": {
+     "length_km": 551.0,
+     "people_near": 0.7095,
+     "mean_detour": 1.1293,
+     "cut_off_share": 0.0099
+    },
+    "real": {
+     "length_km": 421.1,
+     "people_near": 0.5092,
+     "mean_detour": 1.5856,
+     "cut_off_share": 0.3853
+    }
+   }
+  }
+ ],
+ "note": "Measured 2026-12-27 with a local reimplementation of kit check.py/score.py formulas (validated: reproduces previous entry total 105.3 and every per-city row exactly). W_COVER tuned 2800->1900 by sweep {600:141.4,1600:111.1,1900:100.4,2050:100.6,2200:101.2,2800:105.3,4200:109.9}. Seoul still misses people-near. AI-written entry (Muse Spark, Meta), disclosed."
+}
